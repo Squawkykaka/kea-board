@@ -1,0 +1,478 @@
+INFO: kbplacer_plugin_action.py:70: Plugin version: 0.14
+INFO: kbplacer_plugin_action.py:71: Python version: '3.13.9 (main, Oct 14 2025, 13:52:31) [GCC 14.3.0]'
+INFO: kbplacer_plugin_action.py:72: KiCad version: 9.0.5 with 4.2.3 gtk3 (phoenix) wxWidgets 3.2.8
+INFO: kbplacer_dialog.py:631: Language: en
+INFO: kbplacer_plugin_action.py:80: GUI state: {"layout_path": "/home/gleask/downloads/keyboard-layout(2).json", "key_distance": [19.05, 19.05], "key_info": {"annotation_format": "MX{}", "position_option": "Default", "position": {"x": 0.0, "y": 0.0, "orientation": 0.0, "side": "Front"}, "template_path": ""}, "enable_diode_placement": true, "route_switches_with_diodes": true, "optimize_diodes_orientation": true, "diode_info": {"annotation_format": "D{}", "position_option": "Default", "position": {"x": 5.08, "y": 3.03, "orientation": 90.0, "side": "Back"}, "template_path": ""}, "additional_elements": [{"annotation_format": "ST{}", "position_option": "Custom", "position": {"x": 0.0, "y": 0.0, "orientation": 0.0, "side": "Front"}, "template_path": ""}], "route_rows_and_columns": false, "template_path": "", "generate_outline": false, "outline_delta": 0.0}
+DEBUG: key_placer.py:424: Set key 1U distance: 19050000/19050000
+DEBUG: key_placer.py:141: Switches by nets: defaultdict(<class 'list'>, {frozenset({'/COL_3', '/ROW_1'}): ['MX2'], frozenset({'/ROW_1', '/COL_6'}): ['MX6'], frozenset({'/COL_3', '/ROW_3'}): ['MX14'], frozenset({'/ROW_2', '/COL_2'}): ['MX11'], frozenset({'/ROW_1', '/COL_4'}): ['MX1'], frozenset({'/COL_1', '/ROW_3'}): ['MX16'], frozenset({'/COL_6', '/ROW_4'}): ['MX21'], frozenset({'/COL_4', '/ROW_3'}): ['MX13'], frozenset({'/ROW_2', '/COL_3'}): ['MX8'], frozenset({'/ROW_1', '/COL_1'}): ['MX4'], frozenset({'/COL_2', '/ROW_1'}): ['MX5'], frozenset({'/COL_5', '/ROW_2'}): ['MX9'], frozenset({'/COL_5', '/ROW_1'}): ['MX3'], frozenset({'/COL_5', '/ROW_3'}): ['MX15'], frozenset({'/ROW_2', '/COL_6'}): ['MX12'], frozenset({'/ROW_3', '/COL_6'}): ['MX18'], frozenset({'/ROW_2', '/COL_1'}): ['MX10'], frozenset({'/ROW_2', '/COL_4'}): ['MX7'], frozenset({'/COL_2', '/ROW_3'}): ['MX17'], frozenset({'/COL_4', '/ROW_4'}): ['MX19'], frozenset({'/COL_5', '/ROW_4'}): ['MX20']})
+DEBUG: key_placer.py:145: Diodes by switch: {'MX21': ['D21'], 'MX2': ['D2'], 'MX3': ['D3'], 'MX6': ['D6'], 'MX1': ['D1'], 'MX18': ['D18'], 'MX11': ['D11'], 'MX9': ['D9'], 'MX13': ['D13'], 'MX5': ['D5'], 'MX17': ['D17'], 'MX12': ['D12'], 'MX15': ['D15'], 'MX4': ['D4'], 'MX19': ['D19'], 'MX8': ['D8'], 'MX20': ['D20'], 'MX7': ['D7'], 'MX16': ['D16'], 'MX10': ['D10'], 'MX14': ['D14']}
+INFO: kle_serial.py:931: User layout: [[{'y': 1, 'x': 3.5}, 'E'], [{'y': -0.875, 'x': 2.5}, 'W', {'x': 1}, 'R'], [{'y': -0.875, 'x': 5.5}, 'T'], [{'y': -0.875, 'x': 0.5, 'a': 7}, '', {'a': 4}, 'Q'], [{'y': -0.375, 'x': 3.5}, 'D'], [{'y': -0.875, 'x': 2.5}, 'S', {'x': 1}, 'F'], [{'y': -0.875, 'x': 5.5}, 'G'], [{'y': -0.875, 'x': 0.5, 'a': 7}, '', {'a': 4}, 'A'], [{'y': -0.375, 'x': 3.5}, 'C'], [{'y': -0.875, 'x': 2.5}, 'X', {'x': 1}, 'V'], [{'y': -0.875, 'x': 5.5}, 'B'], [{'y': -0.875, 'x': 0.5, 'a': 7}, '', {'a': 4}, 'Z'], [{'rx': 7, 'ry': 4, 'y': 0.20000000000000018, 'x': -3, 'a': 7}, ''], [{'r': 15, 'rx': 6.5, 'ry': 4.25, 'y': 0.25, 'x': -1.1500000000000004}, ''], [{'r': 30, 'y': -1.5, 'x': 0.25, 'h': 1.5}, '']]
+DEBUG: key_placer.py:724: Layout offset: (38100000, 28575000)
+DEBUG: kle_serial.py:990: Layout with: x_ortholinear_keys=18, y_ortholinear_keys=4, rotated_keys=2, encoders=0, iso_enters=0 and unrecognized_shape_keys=0
+DEBUG: kle_serial.py:1015: Layout tagged: [<KeyboardTag.OTHER: 4>]
+WARNING: key_placer.py:741: Layout of this kind with missing key matrix annotations may produce unexpected footprint order. For details see: https://github.com/adamws/kicad-kbplacer/blob/master/docs/annotation_guide.md
+DEBUG: board_modifier.py:94: Setting MX1 footprint position: (114300000, 57150000)
+DEBUG: board_modifier.py:94: Setting MX2 footprint position: (95250000, 59531250)
+DEBUG: board_modifier.py:94: Setting MX3 footprint position: (133350000, 59531250)
+DEBUG: board_modifier.py:94: Setting MX4 footprint position: (152400000, 61912500)
+DEBUG: board_modifier.py:94: Setting MX5 footprint position: (57150000, 64293750)
+DEBUG: board_modifier.py:94: Setting MX6 footprint position: (76200000, 64293750)
+DEBUG: board_modifier.py:94: Setting MX7 footprint position: (114300000, 76200000)
+DEBUG: board_modifier.py:94: Setting MX8 footprint position: (95250000, 78581250)
+DEBUG: board_modifier.py:94: Setting MX9 footprint position: (133350000, 78581250)
+DEBUG: board_modifier.py:94: Setting MX10 footprint position: (152400000, 80962500)
+DEBUG: board_modifier.py:94: Setting MX11 footprint position: (57150000, 83343750)
+DEBUG: board_modifier.py:94: Setting MX12 footprint position: (76200000, 83343750)
+DEBUG: board_modifier.py:94: Setting MX13 footprint position: (114300000, 95250000)
+DEBUG: board_modifier.py:94: Setting MX14 footprint position: (95250000, 97631250)
+DEBUG: board_modifier.py:94: Setting MX15 footprint position: (133350000, 97631250)
+DEBUG: board_modifier.py:94: Setting MX16 footprint position: (152400000, 100012500)
+DEBUG: board_modifier.py:94: Setting MX17 footprint position: (57150000, 102393750)
+DEBUG: board_modifier.py:94: Setting MX18 footprint position: (76200000, 102393750)
+DEBUG: board_modifier.py:94: Setting MX19 footprint position: (123825000, 118110000)
+DEBUG: board_modifier.py:94: Setting MX20 footprint position: (149542500, 123825000)
+DEBUG: board_modifier.py:94: Setting MX21 footprint position: (176212500, 119062500)
+INFO: key_placer.py:1078: Diode info: [ElementInfo(annotation_format='D{}', position_option=<PositionOption.DEFAULT: 'Default'>, position=ElementPosition(x=5.08, y=3.03, orientation=90.0, side=<Side.BACK: 'Back'>), template_path='')]
+DEBUG: board_modifier.py:107: Getting MX1 footprint position: (114300000, 57150000)
+DEBUG: board_modifier.py:94: Setting D1 footprint position: (119380000, 60180000)
+DEBUG: board_modifier.py:107: Getting MX2 footprint position: (95250000, 59531250)
+DEBUG: board_modifier.py:94: Setting D2 footprint position: (100330000, 62561250)
+DEBUG: board_modifier.py:107: Getting MX3 footprint position: (133350000, 59531250)
+DEBUG: board_modifier.py:94: Setting D3 footprint position: (138430000, 62561250)
+DEBUG: board_modifier.py:107: Getting MX4 footprint position: (152400000, 61912500)
+DEBUG: board_modifier.py:94: Setting D4 footprint position: (157480000, 64942500)
+DEBUG: board_modifier.py:107: Getting MX5 footprint position: (57150000, 64293750)
+DEBUG: board_modifier.py:94: Setting D5 footprint position: (62230000, 67323750)
+DEBUG: board_modifier.py:107: Getting MX6 footprint position: (76200000, 64293750)
+DEBUG: board_modifier.py:94: Setting D6 footprint position: (81280000, 67323750)
+DEBUG: board_modifier.py:107: Getting MX7 footprint position: (114300000, 76200000)
+DEBUG: board_modifier.py:94: Setting D7 footprint position: (119380000, 79230000)
+DEBUG: board_modifier.py:107: Getting MX8 footprint position: (95250000, 78581250)
+DEBUG: board_modifier.py:94: Setting D8 footprint position: (100330000, 81611250)
+DEBUG: board_modifier.py:107: Getting MX9 footprint position: (133350000, 78581250)
+DEBUG: board_modifier.py:94: Setting D9 footprint position: (138430000, 81611250)
+DEBUG: board_modifier.py:107: Getting MX10 footprint position: (152400000, 80962500)
+DEBUG: board_modifier.py:94: Setting D10 footprint position: (157480000, 83992500)
+DEBUG: board_modifier.py:107: Getting MX11 footprint position: (57150000, 83343750)
+DEBUG: board_modifier.py:94: Setting D11 footprint position: (62230000, 86373750)
+DEBUG: board_modifier.py:107: Getting MX12 footprint position: (76200000, 83343750)
+DEBUG: board_modifier.py:94: Setting D12 footprint position: (81280000, 86373750)
+DEBUG: board_modifier.py:107: Getting MX13 footprint position: (114300000, 95250000)
+DEBUG: board_modifier.py:94: Setting D13 footprint position: (119380000, 98280000)
+DEBUG: board_modifier.py:107: Getting MX14 footprint position: (95250000, 97631250)
+DEBUG: board_modifier.py:94: Setting D14 footprint position: (100330000, 100661250)
+DEBUG: board_modifier.py:107: Getting MX15 footprint position: (133350000, 97631250)
+DEBUG: board_modifier.py:94: Setting D15 footprint position: (138430000, 100661250)
+DEBUG: board_modifier.py:107: Getting MX16 footprint position: (152400000, 100012500)
+DEBUG: board_modifier.py:94: Setting D16 footprint position: (157480000, 103042500)
+DEBUG: board_modifier.py:107: Getting MX17 footprint position: (57150000, 102393750)
+DEBUG: board_modifier.py:94: Setting D17 footprint position: (62230000, 105423750)
+DEBUG: board_modifier.py:107: Getting MX18 footprint position: (76200000, 102393750)
+DEBUG: board_modifier.py:94: Setting D18 footprint position: (81280000, 105423750)
+DEBUG: board_modifier.py:107: Getting MX19 footprint position: (123825000, 118110000)
+DEBUG: board_modifier.py:94: Setting D19 footprint position: (128905000, 121140000)
+DEBUG: board_modifier.py:107: Getting MX20 footprint position: (146266546, 120133338)
+DEBUG: board_modifier.py:94: Setting D20 footprint position: (150389227, 124374894)
+DEBUG: board_modifier.py:107: Getting D20 footprint position: (150389227, 124374894)
+DEBUG: board_modifier.py:107: Getting MX21 footprint position: (169535838, 124930142)
+DEBUG: board_modifier.py:94: Setting D21 footprint position: (172420247, 130094198)
+DEBUG: board_modifier.py:107: Getting D21 footprint position: (172420247, 130094198)
+DEBUG: key_placer.py:826: Optimizing orientation of MX1 diodes
+DEBUG: board_modifier.py:107: Getting D1 footprint position: (119380000, 60180000)
+DEBUG: key_placer.py:826: Optimizing orientation of MX2 diodes
+DEBUG: board_modifier.py:107: Getting D2 footprint position: (100330000, 62561250)
+DEBUG: key_placer.py:826: Optimizing orientation of MX3 diodes
+DEBUG: board_modifier.py:107: Getting D3 footprint position: (138430000, 62561250)
+DEBUG: key_placer.py:826: Optimizing orientation of MX4 diodes
+DEBUG: board_modifier.py:107: Getting D4 footprint position: (157480000, 64942500)
+DEBUG: key_placer.py:826: Optimizing orientation of MX5 diodes
+DEBUG: board_modifier.py:107: Getting D5 footprint position: (62230000, 67323750)
+DEBUG: key_placer.py:826: Optimizing orientation of MX6 diodes
+DEBUG: board_modifier.py:107: Getting D6 footprint position: (81280000, 67323750)
+DEBUG: key_placer.py:826: Optimizing orientation of MX7 diodes
+DEBUG: board_modifier.py:107: Getting D7 footprint position: (119380000, 79230000)
+DEBUG: key_placer.py:826: Optimizing orientation of MX8 diodes
+DEBUG: board_modifier.py:107: Getting D8 footprint position: (100330000, 81611250)
+DEBUG: key_placer.py:826: Optimizing orientation of MX9 diodes
+DEBUG: board_modifier.py:107: Getting D9 footprint position: (138430000, 81611250)
+DEBUG: key_placer.py:826: Optimizing orientation of MX10 diodes
+DEBUG: board_modifier.py:107: Getting D10 footprint position: (157480000, 83992500)
+DEBUG: key_placer.py:826: Optimizing orientation of MX11 diodes
+DEBUG: board_modifier.py:107: Getting D11 footprint position: (62230000, 86373750)
+DEBUG: key_placer.py:826: Optimizing orientation of MX12 diodes
+DEBUG: board_modifier.py:107: Getting D12 footprint position: (81280000, 86373750)
+DEBUG: key_placer.py:826: Optimizing orientation of MX13 diodes
+DEBUG: board_modifier.py:107: Getting D13 footprint position: (119380000, 98280000)
+DEBUG: key_placer.py:826: Optimizing orientation of MX14 diodes
+DEBUG: board_modifier.py:107: Getting D14 footprint position: (100330000, 100661250)
+DEBUG: key_placer.py:826: Optimizing orientation of MX15 diodes
+DEBUG: board_modifier.py:107: Getting D15 footprint position: (138430000, 100661250)
+DEBUG: key_placer.py:826: Optimizing orientation of MX16 diodes
+DEBUG: board_modifier.py:107: Getting D16 footprint position: (157480000, 103042500)
+DEBUG: key_placer.py:826: Optimizing orientation of MX17 diodes
+DEBUG: board_modifier.py:107: Getting D17 footprint position: (62230000, 105423750)
+DEBUG: key_placer.py:826: Optimizing orientation of MX18 diodes
+DEBUG: board_modifier.py:107: Getting D18 footprint position: (81280000, 105423750)
+DEBUG: key_placer.py:826: Optimizing orientation of MX19 diodes
+DEBUG: board_modifier.py:107: Getting D19 footprint position: (128905000, 121140000)
+DEBUG: key_placer.py:826: Optimizing orientation of MX20 diodes
+DEBUG: board_modifier.py:107: Getting D20 footprint position: (150389227, 124374894)
+DEBUG: key_placer.py:826: Optimizing orientation of MX21 diodes
+DEBUG: board_modifier.py:107: Getting D21 footprint position: (172420247, 130094198)
+DEBUG: key_placer.py:854: Placing additional elements for MX2
+DEBUG: board_modifier.py:107: Getting MX2 footprint position: (95250000, 59531250)
+DEBUG: board_modifier.py:84: Searching for optional ST2 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX6
+DEBUG: board_modifier.py:107: Getting MX6 footprint position: (76200000, 64293750)
+DEBUG: board_modifier.py:84: Searching for optional ST6 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX14
+DEBUG: board_modifier.py:107: Getting MX14 footprint position: (95250000, 97631250)
+DEBUG: board_modifier.py:84: Searching for optional ST14 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX11
+DEBUG: board_modifier.py:107: Getting MX11 footprint position: (57150000, 83343750)
+DEBUG: board_modifier.py:84: Searching for optional ST11 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX1
+DEBUG: board_modifier.py:107: Getting MX1 footprint position: (114300000, 57150000)
+DEBUG: board_modifier.py:84: Searching for optional ST1 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX16
+DEBUG: board_modifier.py:107: Getting MX16 footprint position: (152400000, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST16 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX21
+DEBUG: board_modifier.py:107: Getting MX21 footprint position: (169535838, 124930142)
+DEBUG: board_modifier.py:84: Searching for optional ST21 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX13
+DEBUG: board_modifier.py:107: Getting MX13 footprint position: (114300000, 95250000)
+DEBUG: board_modifier.py:84: Searching for optional ST13 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX8
+DEBUG: board_modifier.py:107: Getting MX8 footprint position: (95250000, 78581250)
+DEBUG: board_modifier.py:84: Searching for optional ST8 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX4
+DEBUG: board_modifier.py:107: Getting MX4 footprint position: (152400000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST4 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX5
+DEBUG: board_modifier.py:107: Getting MX5 footprint position: (57150000, 64293750)
+DEBUG: board_modifier.py:84: Searching for optional ST5 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX9
+DEBUG: board_modifier.py:107: Getting MX9 footprint position: (133350000, 78581250)
+DEBUG: board_modifier.py:84: Searching for optional ST9 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX3
+DEBUG: board_modifier.py:107: Getting MX3 footprint position: (133350000, 59531250)
+DEBUG: board_modifier.py:84: Searching for optional ST3 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX15
+DEBUG: board_modifier.py:107: Getting MX15 footprint position: (133350000, 97631250)
+DEBUG: board_modifier.py:84: Searching for optional ST15 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX12
+DEBUG: board_modifier.py:107: Getting MX12 footprint position: (76200000, 83343750)
+DEBUG: board_modifier.py:84: Searching for optional ST12 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX18
+DEBUG: board_modifier.py:107: Getting MX18 footprint position: (76200000, 102393750)
+DEBUG: board_modifier.py:84: Searching for optional ST18 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX10
+DEBUG: board_modifier.py:107: Getting MX10 footprint position: (152400000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST10 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX7
+DEBUG: board_modifier.py:107: Getting MX7 footprint position: (114300000, 76200000)
+DEBUG: board_modifier.py:84: Searching for optional ST7 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX17
+DEBUG: board_modifier.py:107: Getting MX17 footprint position: (57150000, 102393750)
+DEBUG: board_modifier.py:84: Searching for optional ST17 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX19
+DEBUG: board_modifier.py:107: Getting MX19 footprint position: (123825000, 118110000)
+DEBUG: board_modifier.py:84: Searching for optional ST19 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:854: Placing additional elements for MX20
+DEBUG: board_modifier.py:107: Getting MX20 footprint position: (146266546, 120133338)
+DEBUG: board_modifier.py:84: Searching for optional ST20 footprint in /home/gleask/documents/kicad/kea-board/kea-board.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: key_placer.py:486: Routing MX2 with D2
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX2:2' at (92710000, 54451250) with pad 'D2:2' at (100330000, 60911250) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(92710000, 54451250), (93870000, 54451250)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(93870000, 54451250), (100330000, 60911250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(92710000, 54451250), (99170000, 60911250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX6 with D6
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX6:2' at (73660000, 59213750) with pad 'D6:2' at (81280000, 65673750) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(73660000, 59213750), (74820000, 59213750)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(74820000, 59213750), (81280000, 65673750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(73660000, 59213750), (80120000, 65673750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX14 with D14
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX14:2' at (92710000, 92551250) with pad 'D14:2' at (100330000, 99011250) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(92710000, 92551250), (93870000, 92551250)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(93870000, 92551250), (100330000, 99011250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(92710000, 92551250), (99170000, 99011250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX11 with D11
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX11:2' at (54610000, 78263750) with pad 'D11:2' at (62230000, 84723750) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(54610000, 78263750), (55770000, 78263750)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(55770000, 78263750), (62230000, 84723750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(54610000, 78263750), (61070000, 84723750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX1 with D1
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX1:2' at (111760000, 52070000) with pad 'D1:2' at (119380000, 58530000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(111760000, 52070000), (112920000, 52070000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(112920000, 52070000), (119380000, 58530000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(111760000, 52070000), (118220000, 58530000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX16 with D16
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX16:2' at (149860000, 94932500) with pad 'D16:2' at (157480000, 101392500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(149860000, 94932500), (151020000, 94932500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(151020000, 94932500), (157480000, 101392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(149860000, 94932500), (156320000, 101392500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX21 with D21
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX21:2' at (169876133, 119260733) with pad 'D21:2' at (173245247, 128665256) using coordinate system rotated by 30.0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(169876133, 119260733), (170880722, 119840732)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(170880722, 119840732), (173245247, 128665256)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(169876133, 119260733), (172240657, 128085254)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX13 with D13
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX13:2' at (111760000, 90170000) with pad 'D13:2' at (119380000, 96630000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(111760000, 90170000), (112920000, 90170000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(112920000, 90170000), (119380000, 96630000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(111760000, 90170000), (118220000, 96630000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX8 with D8
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX8:2' at (92710000, 73501250) with pad 'D8:2' at (100330000, 79961250) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(92710000, 73501250), (93870000, 73501250)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(93870000, 73501250), (100330000, 79961250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(92710000, 73501250), (99170000, 79961250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX4 with D4
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX4:2' at (149860000, 56832500) with pad 'D4:2' at (157480000, 63292500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(149860000, 56832500), (151020000, 56832500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(151020000, 56832500), (157480000, 63292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(149860000, 56832500), (156320000, 63292500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX5 with D5
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX5:2' at (54610000, 59213750) with pad 'D5:2' at (62230000, 65673750) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(54610000, 59213750), (55770000, 59213750)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(55770000, 59213750), (62230000, 65673750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(54610000, 59213750), (61070000, 65673750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX9 with D9
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX9:2' at (130810000, 73501250) with pad 'D9:2' at (138430000, 79961250) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(130810000, 73501250), (131970000, 73501250)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(131970000, 73501250), (138430000, 79961250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(130810000, 73501250), (137270000, 79961250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX3 with D3
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX3:2' at (130810000, 54451250) with pad 'D3:2' at (138430000, 60911250) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(130810000, 54451250), (131970000, 54451250)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(131970000, 54451250), (138430000, 60911250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(130810000, 54451250), (137270000, 60911250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX15 with D15
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX15:2' at (130810000, 92551250) with pad 'D15:2' at (138430000, 99011250) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(130810000, 92551250), (131970000, 92551250)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(131970000, 92551250), (138430000, 99011250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(130810000, 92551250), (137270000, 99011250)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX12 with D12
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX12:2' at (73660000, 78263750) with pad 'D12:2' at (81280000, 84723750) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(73660000, 78263750), (74820000, 78263750)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(74820000, 78263750), (81280000, 84723750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(73660000, 78263750), (80120000, 84723750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX18 with D18
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX18:2' at (73660000, 97313750) with pad 'D18:2' at (81280000, 103773750) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(73660000, 97313750), (74820000, 97313750)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(74820000, 97313750), (81280000, 103773750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(73660000, 97313750), (80120000, 103773750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX10 with D10
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX10:2' at (149860000, 75882500) with pad 'D10:2' at (157480000, 82342500) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(149860000, 75882500), (151020000, 75882500)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(151020000, 75882500), (157480000, 82342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(149860000, 75882500), (156320000, 82342500)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX7 with D7
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX7:2' at (111760000, 71120000) with pad 'D7:2' at (119380000, 77580000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(111760000, 71120000), (112920000, 71120000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(112920000, 71120000), (119380000, 77580000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(111760000, 71120000), (118220000, 77580000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX17 with D17
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX17:2' at (54610000, 97313750) with pad 'D17:2' at (62230000, 103773750) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(54610000, 97313750), (55770000, 97313750)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(55770000, 97313750), (62230000, 103773750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(54610000, 97313750), (61070000, 103773750)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX19 with D19
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX19:2' at (121285000, 113030000) with pad 'D19:2' at (128905000, 119490000) using coordinate system rotated by 0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(121285000, 113030000), (122445000, 113030000)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(122445000, 113030000), (128905000, 119490000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(121285000, 113030000), (127745000, 119490000)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:486: Routing MX20 with D20
+INFO: key_placer.py:488: Using internal autorouter method
+DEBUG: board_modifier.py:541: Routing at B.Cu layer
+DEBUG: board_modifier.py:558: Netclass: Default, track width: 200000
+DEBUG: board_modifier.py:620: Routing pad 'MX20:2' at (145127895, 114569034) with pad 'D20:2' at (150816277, 122781116) using coordinate system rotated by 15.0 degree(s)
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(145127895, 114569034), (146248366, 114869262)]
+INFO: board_modifier.py:469: Track added
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(146248366, 114869262), (150816277, 122781116)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: board_modifier.py:464: Adding track segment (B.Cu): [(145127895, 114569034), (149695804, 122480886)]
+DEBUG: board_modifier.py:474: Could not add track segment due to detected collision
+INFO: key_placer.py:520: Removing dangling tracks
+INFO: key_placer.py:532: Removing 0fd0b0fa-54d8-4fba-a6db-59c223e59766
+INFO: key_placer.py:532: Removing d53ddaab-4090-4219-8866-c78c3d9c5fb7
+INFO: key_placer.py:532: Removing b2074855-fc5b-4de1-9aaf-5835583d18a7
+INFO: key_placer.py:532: Removing d475716e-6afa-4754-b244-df6966983e7e
+INFO: key_placer.py:532: Removing 80d5ac30-5b06-4a4e-94fe-4e1e93cbfc62
+INFO: key_placer.py:532: Removing 4189b6bf-c18b-4c45-9c3e-6b40bf180610
+INFO: key_placer.py:532: Removing c4c8f571-f7ee-4526-8a63-c33e8e628bda
+INFO: key_placer.py:532: Removing 9a18501f-212a-4296-8519-4247844dabf9
+INFO: key_placer.py:532: Removing 0e70a3ef-9215-451c-a827-05e8f91e5938
+INFO: key_placer.py:532: Removing aa643692-9000-4fdf-9c45-53ff270ff660
+INFO: key_placer.py:532: Removing 075e6e2a-3e53-4acc-9325-5fb7067e4738
+INFO: key_placer.py:532: Removing 9fe68d7b-9b84-47f9-8117-e877f65a3814
+INFO: key_placer.py:532: Removing 05512bb8-ca97-491d-8d73-f3d297327621
+INFO: key_placer.py:532: Removing 07e5dfe3-3c85-4266-ad73-01a2fcad32fb
+INFO: key_placer.py:532: Removing 75f9c69e-9ca9-4854-870a-8f2a7038c78a
+INFO: key_placer.py:532: Removing 43f284f0-64f5-4d78-8869-8eba8b11e1f3
+INFO: key_placer.py:532: Removing 25d7153c-5a34-4684-ab7f-4f36a1d9cc71
+INFO: key_placer.py:532: Removing 127dc03f-aec5-438c-8288-51179621dbd1
+INFO: key_placer.py:532: Removing bfe600b9-19dd-4441-af11-0aa0e569877d
+INFO: key_placer.py:532: Removing 4ff5e384-cc40-4bcf-90cb-a8472f7c2c83
+INFO: key_placer.py:532: Removing 832528b8-b0e8-444b-ace7-439209c620fc
+INFO: key_placer.py:532: Removing cc7a9684-6a40-4e96-832d-8da10f145f50
+INFO: key_placer.py:532: Removing f66356fb-dd5b-499b-9eca-958c6c9577be
+INFO: key_placer.py:532: Removing 9564b4fc-dd23-460d-bb84-f17172042d4b
+INFO: key_placer.py:532: Removing 34c60911-0fb0-4ffe-8a16-5a81a8351bcc
+INFO: key_placer.py:532: Removing 69ba23ee-34ec-4557-98ab-bb35fbddb6a9
+INFO: key_placer.py:532: Removing 839fd451-0b63-46b4-bdef-ebe9378c8603
+INFO: key_placer.py:532: Removing 7c0e35d0-79b3-4e22-9152-4cbd3a4e25af
+INFO: key_placer.py:532: Removing de4aa5ec-f63f-4f70-8fd6-fd904db34f75
+INFO: key_placer.py:532: Removing 7672a5d4-07c3-40b6-92c4-44d4844d62c8
+INFO: key_placer.py:532: Removing 8b84c832-2c7a-492b-9bc5-0fa8e5cabc06
+INFO: key_placer.py:532: Removing 7840fc37-5637-4f82-94d8-7e5e149319e1
+INFO: key_placer.py:532: Removing cf10e31c-e712-4f5d-bf99-552607bed6df
+INFO: key_placer.py:532: Removing 0dafe744-4d15-400b-8f4c-4928e2529553
+INFO: key_placer.py:532: Removing 9a4a3bc4-d562-49a0-af14-8cde6fd74b6e
+INFO: key_placer.py:532: Removing d0dc3f0c-ab10-42e7-bdcf-0757045bca31
+INFO: key_placer.py:532: Removing 236d02b6-f75a-4b7c-9f83-053d1b5d8c81
+INFO: key_placer.py:532: Removing d19dc255-5061-4c20-a073-34636327b046
+INFO: key_placer.py:520: Removing dangling tracks
+INFO: key_placer.py:532: Removing 8adb3764-78e7-4dfb-8f83-5bbc81927d8b
+INFO: key_placer.py:520: Removing dangling tracks

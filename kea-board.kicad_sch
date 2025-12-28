@@ -5,6 +5,292 @@
 	(uuid "f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c")
 	(paper "A3")
 	(lib_symbols
+		(symbol "Connector:Conn_01x05_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05_Pin"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x05_Pin_1_1"
+				(rectangle
+					(start 0.8636 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy 0.8636 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
@@ -702,148 +988,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x02"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Conn_01x02_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1379,6 +1523,174 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -1801,6 +2113,280 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Downloaded:W25Q80DVSSIG"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 40.64 10.16 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "W25Q80DVSSIG"
+				(at 40.64 7.62 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "WIN_SS-8_WIN"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "W25Q80DVSSIG"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "W25Q80DVSSIG"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "WIN_SS-8_WIN WIN_SS-8_WIN-M WIN_SS-8_WIN-L"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "W25Q80DVSSIG_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -12.7)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -12.7) (xy 73.66 -12.7)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 73.66 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 73.66 -12.7) (xy 73.66 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at 0 0 0)
+					(length 7.62)
+					(name "*CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "DO(IO1)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "*WP(IO2)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 0)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 81.28 0 180)
+					(length 7.62)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 81.28 -2.54 180)
+					(length 7.62)
+					(name "*HOLD(IO3)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 81.28 -5.08 180)
+					(length 7.62)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 81.28 -7.62 180)
+					(length 7.62)
+					(name "DI(IO0)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2925,45 +3511,35 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Memory_Flash:AT25DF041x-UxN-x"
+		(symbol "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "U"
-				(at -6.35 11.43 0)
+			(property "Reference" "MX"
+				(at 3.048 1.016 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "MX_SW_HS"
+				(at 0 -3.81 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "AT25DF041x-UxN-x"
-				(at 11.43 11.43 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_CSP:WLCSP-8_1.58x1.63x0.35mm_Layout3x5_P0.35x0.4mm_Ball0.25mm_Pad0.25mm_NSMD"
-				(at -5.08 -15.24 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.adestotech.com/wp-content/uploads/DS-AT25DF041B_040.pdf"
-				(at 0 17.78 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "4-Mbit, 1.65V Minimum SPI Serial Flash Memory with Dual-I/O, WLCSP-8"
+			(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2972,7 +3548,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "SPI DSPI 4Mbit 1.65V"
+			(property "Datasheet" "~"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2981,7 +3557,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "WLCSP?8*1.58x1.63*Layout3x5*P0.35x0.4mm*Ball0.25mm*"
+			(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2990,103 +3566,97 @@
 					(hide yes)
 				)
 			)
-			(symbol "AT25DF041x-UxN-x_0_1"
-				(rectangle
-					(start -7.62 10.16)
-					(end 7.62 -10.16)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MX_SW_HS_CPG151101S11_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -1.524 1.524) (xy -1.524 1.524)
+					)
 					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
-			)
-			(symbol "AT25DF041x-UxN-x_1_1"
-				(pin input line
-					(at -10.16 7.62 0)
-					(length 2.54)
-					(name "~{CS}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+				(circle
+					(center -1.1684 1.1684)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
 					)
-					(number "A3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+					(fill
+						(type none)
 					)
 				)
-				(pin input line
-					(at -10.16 5.08 0)
-					(length 2.54)
-					(name "SCK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+				(polyline
+					(pts
+						(xy -0.508 2.54) (xy 2.54 -0.508)
 					)
-					(number "E1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
-				(pin bidirectional line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "SI/IO0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 2.032 2.032)
 					)
-					(number "D2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
-				(pin bidirectional line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "SO/IO1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+				(circle
+					(center 1.143 -1.1938)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
 					)
-					(number "C3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+					(fill
+						(type none)
 					)
 				)
-				(pin bidirectional line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "~{WP}"
+				(polyline
+					(pts
+						(xy 1.524 -1.524) (xy 2.54 -2.54) (xy 2.54 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -2.54 2.54 0)
+					(length 0)
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "E3"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3094,53 +3664,17 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at -10.16 -5.08 0)
-					(length 2.54)
-					(name "~{HOLD}"
+				(pin passive line
+					(at 2.54 -2.54 180)
+					(length 0)
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "C1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 12.7 270)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -12.7 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B2"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3866,6 +4400,107 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VBUS"
 			(power)
 			(pin_numbers
@@ -4023,10 +4658,34 @@
 		(uuid "7f076a65-ca14-4f8e-bc26-37d53d302602")
 	)
 	(junction
+		(at 369.57 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0323b069-edf1-4ce8-a69d-76403550cfb9")
+	)
+	(junction
+		(at 360.68 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "05afb823-a8de-4b41-9700-51eaf2bc41bf")
+	)
+	(junction
+		(at 369.57 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06f0efd4-670a-41b8-8481-6e817cc07804")
+	)
+	(junction
 		(at 226.06 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "06f12d6e-b6ca-4021-83a1-d0e3c7bd186c")
+	)
+	(junction
+		(at 55.88 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "072d0541-ff29-45b3-926d-f7a8ef3296a8")
 	)
 	(junction
 		(at 181.61 34.29)
@@ -4041,16 +4700,40 @@
 		(uuid "116f9cd1-7b53-4c05-9f87-a309f32442a9")
 	)
 	(junction
+		(at 313.69 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14d2d09a-a1e5-4de5-a544-a9d6127a8ad2")
+	)
+	(junction
 		(at 203.2 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1602624c-3039-42b6-977e-ee7b4fd71de0")
 	)
 	(junction
+		(at 332.74 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b697ec4-9e91-49dc-9613-5e5a93aaa00d")
+	)
+	(junction
+		(at 327.66 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1be954ac-d285-4c18-9965-46adc35a3ced")
+	)
+	(junction
 		(at 248.92 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ff3e64e-bfae-411f-ad44-b622d4f92dc3")
+	)
+	(junction
+		(at 360.68 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2317b45a-315c-4671-a196-3f22ba455aed")
 	)
 	(junction
 		(at 177.8 39.37)
@@ -4063,6 +4746,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c89ed1b-7e4f-4371-a0e6-494ce421383e")
+	)
+	(junction
+		(at 327.66 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e67f034-81cf-4dae-a46d-18319f88831d")
 	)
 	(junction
 		(at 226.06 31.75)
@@ -4083,6 +4772,12 @@
 		(uuid "32847dba-9b55-46ee-850f-c43c113f5c8e")
 	)
 	(junction
+		(at 104.14 198.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "342138bf-713c-496f-8ce8-cf6d85ba9c43")
+	)
+	(junction
 		(at 237.49 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4095,10 +4790,22 @@
 		(uuid "4b007a62-1d2d-4a62-8975-738d703114b0")
 	)
 	(junction
-		(at 74.93 132.08)
+		(at 313.69 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4e3de53e-d0a0-4b3e-a9ec-8ee20c82cbf7")
+		(uuid "4cfb4c9b-42d6-4176-8ed0-4db42f059e3a")
+	)
+	(junction
+		(at 332.74 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e1ccf47-9256-4352-976f-515ab9a8a13c")
+	)
+	(junction
+		(at 360.68 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54101c5f-1a3d-4d1b-bbb2-d3bf04aa664e")
 	)
 	(junction
 		(at 157.48 31.75)
@@ -4119,10 +4826,28 @@
 		(uuid "658e8b63-11cc-4773-b962-3ec9504c9a12")
 	)
 	(junction
+		(at 341.63 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6678f113-e916-48a8-a2e9-e49a14cf9c79")
+	)
+	(junction
 		(at 214.63 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6cdbf3e2-9b70-4e9b-bbd9-792cb4356f7e")
+	)
+	(junction
+		(at 341.63 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6f01e664-ec92-403b-815f-4efe02a271ff")
+	)
+	(junction
+		(at 299.72 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "721e9b7a-f7da-48df-9009-c5904b520a03")
 	)
 	(junction
 		(at 175.26 39.37)
@@ -4131,16 +4856,28 @@
 		(uuid "76361070-4d35-49a9-89ab-07db58193278")
 	)
 	(junction
+		(at 360.68 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76f0dcc7-61eb-4efa-8e9d-41dfb422446d")
+	)
+	(junction
+		(at 369.57 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80a26d8b-9ee7-4ac2-b574-3daa6209e6ea")
+	)
+	(junction
+		(at 355.6 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83b4c49f-fd8f-4d69-be2d-95e3f4aa5ef7")
+	)
+	(junction
 		(at 172.72 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8e450597-528e-4f44-9aae-6ff86fd4d1ae")
-	)
-	(junction
-		(at 53.34 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "94960966-1772-4f83-bc38-5e608c28fed9")
 	)
 	(junction
 		(at 52.07 55.88)
@@ -4149,16 +4886,58 @@
 		(uuid "963f80f7-dd0a-43f4-9ec6-6b9d46acf5af")
 	)
 	(junction
+		(at 318.77 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9fc2ffb2-7d5a-469c-a910-d9e1e1cfea3d")
+	)
+	(junction
+		(at 318.77 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1a91fdb-3185-4dd9-baa0-1588f78f99fb")
+	)
+	(junction
 		(at 20.32 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "abbfda8f-8149-467f-8a87-44f23e461c25")
 	)
 	(junction
+		(at 332.74 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9477d35-84aa-4396-b912-1f360e76af7a")
+	)
+	(junction
+		(at 355.6 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb27a04e-4125-457b-8540-57cb5a9d97cd")
+	)
+	(junction
+		(at 341.63 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be83fad2-2373-4bcb-a745-edab502273f5")
+	)
+	(junction
+		(at 346.71 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf54f44d-a6f4-4ed6-8cd3-e9aaef6887b5")
+	)
+	(junction
 		(at 181.61 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c26020b1-6181-4dbb-b51c-1db1bd4de5f6")
+	)
+	(junction
+		(at 318.77 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d071d885-83b1-4753-9db8-508b04207add")
 	)
 	(junction
 		(at 203.2 31.75)
@@ -4173,6 +4952,12 @@
 		(uuid "d59f63a3-f0de-41fb-acd3-b4a8c14b2676")
 	)
 	(junction
+		(at 299.72 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6d50e2f-c482-4b16-9d36-f953b4edcf65")
+	)
+	(junction
 		(at 214.63 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4185,22 +4970,52 @@
 		(uuid "db6fa682-73fe-4e52-aa47-cea9ced887fd")
 	)
 	(junction
+		(at 346.71 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2c6ca80-84b6-46b9-b8ed-3d50c1eed3bf")
+	)
+	(junction
 		(at 40.64 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e3d4b31a-3d9e-41b1-bf43-b268747ac5b2")
 	)
 	(junction
-		(at 177.8 34.29)
+		(at 355.6 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e4cd8779-8d3d-42ae-920b-aadf276de7b1")
+		(uuid "e3f705f2-061c-487c-95b6-00bd093aff30")
+	)
+	(junction
+		(at 346.71 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e69b6611-0379-4cd4-a189-20e3e6cdb4e8")
 	)
 	(junction
 		(at 237.49 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "edbb4ff4-55cd-4d4c-ae60-51e79875957d")
+	)
+	(junction
+		(at 304.8 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eeae85a2-3ef2-4c96-9bec-514c35f5692c")
+	)
+	(junction
+		(at 304.8 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef4950e1-2d6d-448c-bc73-12b98ca23651")
+	)
+	(junction
+		(at 346.71 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f74bb90e-2233-4a33-90b4-8e71066248cb")
 	)
 	(junction
 		(at 191.77 31.75)
@@ -4220,9 +5035,29 @@
 		(color 0 0 0 0)
 		(uuid "f974265a-a542-4563-bd21-4848e5ddd84a")
 	)
+	(junction
+		(at 185.42 184.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd9197a8-c83e-4400-a1ab-d6e21d1e1d43")
+	)
+	(junction
+		(at 304.8 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fef58f9d-662d-4732-9049-1a9da74a7c25")
+	)
 	(no_connect
 		(at 52.07 72.39)
 		(uuid "37d08508-b832-441e-b824-07e0bd97b6d0")
+	)
+	(no_connect
+		(at 142.24 113.03)
+		(uuid "39093dd6-829e-4137-948a-46e28f42568e")
+	)
+	(no_connect
+		(at 142.24 115.57)
+		(uuid "650db65b-41e7-42ab-be62-08c2a4e19f8e")
 	)
 	(no_connect
 		(at 29.21 80.01)
@@ -4234,13 +5069,13 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 151.13) (xy 64.77 151.13)
+			(xy 304.8 107.95) (xy 318.77 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00b1d0fe-dfcb-4c8f-94ac-54537c9ea321")
+		(uuid "05250f62-ebc2-44ce-aa86-5e203590955d")
 	)
 	(wire
 		(pts
@@ -4251,6 +5086,16 @@
 			(type default)
 		)
 		(uuid "0568d3bd-99da-4ad8-8e16-686e9977ddd9")
+	)
+	(wire
+		(pts
+			(xy 304.8 128.27) (xy 318.77 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06169daf-2e20-4cae-afba-3349be4590e4")
 	)
 	(wire
 		(pts
@@ -4274,7 +5119,17 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 185.42) (xy 57.15 185.42)
+			(xy 327.66 60.96) (xy 327.66 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "082969eb-544b-4035-9d78-9d2770b11002")
+	)
+	(wire
+		(pts
+			(xy 52.07 185.42) (xy 55.88 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4294,6 +5149,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 107.95) (xy 360.68 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10e0b203-3a32-46e0-9578-bc5597d7118b")
+	)
+	(wire
+		(pts
 			(xy 137.16 46.99) (xy 142.24 46.99)
 		)
 		(stroke
@@ -4304,13 +5169,23 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 158.75) (xy 64.77 158.75)
+			(xy 346.71 85.09) (xy 346.71 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "17d1b641-03f6-49ce-9545-1168bd488163")
+		(uuid "141c46e5-a21b-45a4-866c-8a98814649a9")
+	)
+	(wire
+		(pts
+			(xy 179.07 184.15) (xy 185.42 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1570bce9-cc63-45d4-9cd7-3389d8340d6f")
 	)
 	(wire
 		(pts
@@ -4324,13 +5199,43 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 177.8) (xy 57.15 177.8)
+			(xy 40.64 177.8) (xy 55.88 177.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1abd9b30-cc64-4e46-b378-08f51dc63b19")
+	)
+	(wire
+		(pts
+			(xy 304.8 88.9) (xy 318.77 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bfb92b6-c001-425b-9db3-348964633876")
+	)
+	(wire
+		(pts
+			(xy 360.68 128.27) (xy 374.65 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2071e3d6-c180-4d43-a3ca-8501545dbb8d")
+	)
+	(wire
+		(pts
+			(xy 355.6 91.44) (xy 355.6 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "238f478f-d087-42ae-989d-cb5b110cde9d")
 	)
 	(wire
 		(pts
@@ -4364,6 +5269,36 @@
 	)
 	(wire
 		(pts
+			(xy 332.74 124.46) (xy 346.71 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2923c8e0-19a4-4e77-a5bb-c5c20d28db95")
+	)
+	(wire
+		(pts
+			(xy 341.63 60.96) (xy 341.63 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a6a28a7-5701-4511-8b00-7c13498c04c8")
+	)
+	(wire
+		(pts
+			(xy 374.65 147.32) (xy 360.68 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a6ea12e-c129-40f4-82de-b4299ba60482")
+	)
+	(wire
+		(pts
 			(xy 52.07 55.88) (xy 66.04 55.88)
 		)
 		(stroke
@@ -4381,16 +5316,6 @@
 			(type default)
 		)
 		(uuid "2bd91592-eac3-4c22-98ae-46b36a371388")
-	)
-	(wire
-		(pts
-			(xy 43.18 146.05) (xy 53.34 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c44b571-f587-4aef-a465-49d465b6f19d")
 	)
 	(wire
 		(pts
@@ -4414,16 +5339,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 139.7) (xy 53.34 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "329ca422-dd26-4b03-a947-5a7fa26cca7e")
-	)
-	(wire
-		(pts
 			(xy 57.15 46.99) (xy 57.15 48.26)
 		)
 		(stroke
@@ -4444,13 +5359,33 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 132.08) (xy 74.93 140.97)
+			(xy 369.57 115.57) (xy 369.57 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3bb6de07-793e-4b69-96b0-df93de3185fe")
+		(uuid "38a61c58-8949-4f2c-939c-e4d9f2e2f3e6")
+	)
+	(wire
+		(pts
+			(xy 346.71 85.09) (xy 332.74 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a0a2a06-ce3f-4a38-8273-823683d4c4e9")
+	)
+	(wire
+		(pts
+			(xy 327.66 91.44) (xy 327.66 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ae02918-74b2-4507-90dc-b759d4ec189a")
 	)
 	(wire
 		(pts
@@ -4474,13 +5409,23 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 129.54) (xy 74.93 132.08)
+			(xy 360.68 147.32) (xy 360.68 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "563f46c3-dd45-4aed-840b-5e751728026d")
+		(uuid "4bba4db2-09d9-49b5-bbac-f6fd0ee60c57")
+	)
+	(wire
+		(pts
+			(xy 313.69 95.25) (xy 313.69 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52db1fc7-fa39-4bc4-839b-bb768e95e37c")
 	)
 	(wire
 		(pts
@@ -4494,13 +5439,23 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 153.67) (xy 64.77 153.67)
+			(xy 346.71 140.97) (xy 346.71 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5ad5ada3-c7de-47f5-b877-bae62ef6eedb")
+		(uuid "58441033-f92f-4b98-8e54-9a0d2c07e34a")
+	)
+	(wire
+		(pts
+			(xy 332.74 85.09) (xy 332.74 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b7c5778-951c-4125-bd2f-50f3f4d6423f")
 	)
 	(wire
 		(pts
@@ -4514,16 +5469,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 146.05) (xy 64.77 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e01f227-44bd-469b-9330-ce119ff76dad")
-	)
-	(wire
-		(pts
 			(xy 181.61 34.29) (xy 181.61 31.75)
 		)
 		(stroke
@@ -4531,6 +5476,16 @@
 			(type default)
 		)
 		(uuid "5ea42d38-8f10-43b5-86ac-95deb5df8171")
+	)
+	(wire
+		(pts
+			(xy 374.65 88.9) (xy 360.68 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eeadc37-3ea6-4677-8964-6d4b3500925d")
 	)
 	(wire
 		(pts
@@ -4554,6 +5509,16 @@
 	)
 	(wire
 		(pts
+			(xy 346.71 143.51) (xy 360.68 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "692c8236-04ef-4f9d-88a3-fd35dd96782a")
+	)
+	(wire
+		(pts
 			(xy 177.8 34.29) (xy 181.61 34.29)
 		)
 		(stroke
@@ -4574,6 +5539,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 124.46) (xy 360.68 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ad9651b-18a3-46f3-a7f2-c993fd2771f6")
+	)
+	(wire
+		(pts
 			(xy 157.48 31.75) (xy 162.56 31.75)
 		)
 		(stroke
@@ -4581,6 +5556,16 @@
 			(type default)
 		)
 		(uuid "6c7c7014-0fcb-4c93-b999-249eaf69cf44")
+	)
+	(wire
+		(pts
+			(xy 318.77 107.95) (xy 332.74 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d5533d7-058c-4aec-ab1b-aa590bb9185b")
 	)
 	(wire
 		(pts
@@ -4604,13 +5589,43 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 148.59) (xy 64.77 148.59)
+			(xy 332.74 104.14) (xy 346.71 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "73a566e6-97ae-43e8-8a6a-4a3f682b9f4c")
+		(uuid "71138471-af55-44d8-8904-eb6bfb77f02d")
+	)
+	(wire
+		(pts
+			(xy 346.71 104.14) (xy 360.68 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7361befe-4938-41c2-9e7c-ab70afff653b")
+	)
+	(wire
+		(pts
+			(xy 355.6 111.76) (xy 355.6 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74317aea-7493-4220-9de2-dcbe566436fb")
+	)
+	(wire
+		(pts
+			(xy 346.71 124.46) (xy 360.68 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7449d22f-6d99-49f4-ac45-561ca7470dec")
 	)
 	(wire
 		(pts
@@ -4624,13 +5639,33 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 146.05) (xy 35.56 146.05)
+			(xy 313.69 76.2) (xy 313.69 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7647adb9-dcde-40b3-8b9b-1debe1b44efc")
+	)
+	(wire
+		(pts
+			(xy 76.2 198.12) (xy 85.09 198.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7b07b730-7b7b-4ed0-9ed2-4df8a4bc1d8a")
+	)
+	(wire
+		(pts
+			(xy 332.74 88.9) (xy 318.77 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b27d8b3-d3b7-4ee4-b258-051aa54b35ca")
 	)
 	(wire
 		(pts
@@ -4654,13 +5689,13 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 33.02) (xy 177.8 34.29)
+			(xy 292.1 140.97) (xy 346.71 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "80d9bad1-1baa-4880-a2e5-6515049233b7")
+		(uuid "81813041-6d14-418d-8caa-a68f6136a78c")
 	)
 	(wire
 		(pts
@@ -4674,6 +5709,36 @@
 	)
 	(wire
 		(pts
+			(xy 355.6 60.96) (xy 355.6 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81c0a44e-9ae4-4871-bbe1-8211ad29e6b9")
+	)
+	(wire
+		(pts
+			(xy 369.57 76.2) (xy 369.57 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85fbbde9-0cb9-408f-9838-fa96f6200d1e")
+	)
+	(wire
+		(pts
+			(xy 299.72 76.2) (xy 299.72 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8686a644-3567-40de-bdaf-e45aedeebc07")
+	)
+	(wire
+		(pts
 			(xy 177.8 34.29) (xy 177.8 39.37)
 		)
 		(stroke
@@ -4681,6 +5746,16 @@
 			(type default)
 		)
 		(uuid "8de5d9f1-a3db-40dc-b0c0-ea00ee2794d1")
+	)
+	(wire
+		(pts
+			(xy 313.69 60.96) (xy 313.69 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e1df5ce-ecdf-44ca-a159-0433f10c9683")
 	)
 	(wire
 		(pts
@@ -4704,6 +5779,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 198.12) (xy 104.14 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96cdf2bb-a7cb-4fd2-b7d7-5d9e3ba366ac")
+	)
+	(wire
+		(pts
 			(xy 140.97 36.83) (xy 149.86 36.83)
 		)
 		(stroke
@@ -4714,6 +5799,36 @@
 	)
 	(wire
 		(pts
+			(xy 299.72 60.96) (xy 299.72 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "990bc077-de52-4d24-a65a-054ed137f481")
+	)
+	(wire
+		(pts
+			(xy 299.72 95.25) (xy 299.72 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bbfddb4-b77a-4070-9a7c-2d1c8407e850")
+	)
+	(wire
+		(pts
+			(xy 104.14 184.15) (xy 104.14 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e6a6591-0604-485e-975c-9b463afb682f")
+	)
+	(wire
+		(pts
 			(xy 162.56 31.75) (xy 162.56 39.37)
 		)
 		(stroke
@@ -4721,6 +5836,16 @@
 			(type default)
 		)
 		(uuid "a02890c4-79bf-4332-965b-d387415a032d")
+	)
+	(wire
+		(pts
+			(xy 360.68 88.9) (xy 360.68 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a228f4a4-f0b7-4c1e-9436-55b1aef5d88e")
 	)
 	(wire
 		(pts
@@ -4744,6 +5869,16 @@
 	)
 	(wire
 		(pts
+			(xy 327.66 72.39) (xy 327.66 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a725ca1c-e3f1-41fc-a644-9f967c0063d4")
+	)
+	(wire
+		(pts
 			(xy 95.25 53.34) (xy 93.98 53.34)
 		)
 		(stroke
@@ -4751,6 +5886,16 @@
 			(type default)
 		)
 		(uuid "aaaededd-7041-4d42-8b75-09fec63d5d97")
+	)
+	(wire
+		(pts
+			(xy 292.1 107.95) (xy 304.8 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac004027-ebc3-413d-b523-c34572474f48")
 	)
 	(wire
 		(pts
@@ -4774,6 +5919,16 @@
 	)
 	(wire
 		(pts
+			(xy 369.57 95.25) (xy 369.57 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0f3767b-ab3c-44e8-9493-7915111afda5")
+	)
+	(wire
+		(pts
 			(xy 20.32 187.96) (xy 20.32 185.42)
 		)
 		(stroke
@@ -4794,26 +5949,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 156.21) (xy 64.77 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4ec6080-d5af-4e6c-bbe8-31b74670ade2")
-	)
-	(wire
-		(pts
-			(xy 74.93 132.08) (xy 81.28 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8189da0-dcbd-4ca8-afbc-48f771aa2961")
-	)
-	(wire
-		(pts
 			(xy 118.11 48.26) (xy 118.11 49.53)
 		)
 		(stroke
@@ -4821,6 +5956,46 @@
 			(type default)
 		)
 		(uuid "b954b7b3-25da-43f5-bab6-33386ea048d3")
+	)
+	(wire
+		(pts
+			(xy 341.63 69.85) (xy 341.63 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c43ef586-2606-4d17-a983-a998052aa305")
+	)
+	(wire
+		(pts
+			(xy 346.71 101.6) (xy 346.71 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c710f8fa-6e17-42d0-ad08-ef3aeab470b2")
+	)
+	(wire
+		(pts
+			(xy 360.68 85.09) (xy 346.71 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc7c4310-42ae-43fb-b731-f4b4faa38039")
+	)
+	(wire
+		(pts
+			(xy 185.42 184.15) (xy 189.23 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd9d1010-5f41-47d9-8da6-332d6c25995e")
 	)
 	(wire
 		(pts
@@ -4834,6 +6009,16 @@
 	)
 	(wire
 		(pts
+			(xy 292.1 88.9) (xy 304.8 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdba6c40-297a-4cf2-aef5-29355bd8b2f8")
+	)
+	(wire
+		(pts
 			(xy 137.16 50.8) (xy 132.08 50.8)
 		)
 		(stroke
@@ -4844,6 +6029,46 @@
 	)
 	(wire
 		(pts
+			(xy 332.74 107.95) (xy 332.74 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf64cbe7-a0ab-4e22-9bcc-98b256db6313")
+	)
+	(wire
+		(pts
+			(xy 369.57 60.96) (xy 369.57 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d03563f3-a19f-4bbf-a4aa-48bd25a266cc")
+	)
+	(wire
+		(pts
+			(xy 332.74 128.27) (xy 318.77 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2f21f1d-4a1c-413e-844e-3d67b2a47159")
+	)
+	(wire
+		(pts
+			(xy 341.63 109.22) (xy 341.63 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d33c5c2a-ee68-4cf6-beaa-7abdc2e0b2b1")
+	)
+	(wire
+		(pts
 			(xy 52.07 100.33) (xy 53.34 100.33)
 		)
 		(stroke
@@ -4851,6 +6076,26 @@
 			(type default)
 		)
 		(uuid "d5475631-3ced-46c0-93a9-9bbbf049af6f")
+	)
+	(wire
+		(pts
+			(xy 292.1 128.27) (xy 304.8 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d54b99df-f962-49d3-bee5-9277a3765ec9")
+	)
+	(wire
+		(pts
+			(xy 346.71 121.92) (xy 346.71 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5d33142-6045-4631-b42b-f8cdb25e7f76")
 	)
 	(wire
 		(pts
@@ -4874,13 +6119,13 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 148.59) (xy 29.21 148.59)
+			(xy 332.74 124.46) (xy 332.74 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d95eaca9-f7ab-4165-b780-290d4cd83468")
+		(uuid "dbd14dfc-0d9a-41ef-b1fe-c31538414558")
 	)
 	(wire
 		(pts
@@ -4904,16 +6149,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 132.08) (xy 74.93 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2fa4d54-a2aa-480e-ab06-159e30bc9385")
-	)
-	(wire
-		(pts
 			(xy 226.06 31.75) (xy 237.49 31.75)
 		)
 		(stroke
@@ -4921,6 +6156,16 @@
 			(type default)
 		)
 		(uuid "e44663c4-cd9b-4b69-a2b0-e68e524e2445")
+	)
+	(wire
+		(pts
+			(xy 104.14 184.15) (xy 171.45 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5f77718-6d8e-4161-b63b-226d76d880ad")
 	)
 	(wire
 		(pts
@@ -4951,6 +6196,36 @@
 			(type default)
 		)
 		(uuid "eadb027c-60a6-4e13-ae45-fe8ca63b61b1")
+	)
+	(wire
+		(pts
+			(xy 185.42 182.88) (xy 185.42 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb84cdb5-d94a-4b5a-9483-6c58aa16f9f2")
+	)
+	(wire
+		(pts
+			(xy 355.6 72.39) (xy 355.6 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec2aefbd-e76e-4830-97ce-a98b73a03307")
+	)
+	(wire
+		(pts
+			(xy 374.65 107.95) (xy 360.68 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee8e005b-812d-4f2b-af95-8e6d2c8abb88")
 	)
 	(wire
 		(pts
@@ -4992,6 +6267,26 @@
 		)
 		(uuid "f8e9bff7-9b44-40af-8da1-8d7134e8f6ec")
 	)
+	(wire
+		(pts
+			(xy 185.42 184.15) (xy 185.42 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f90d1f1b-fa3a-4250-a27a-8186778d60fc")
+	)
+	(wire
+		(pts
+			(xy 341.63 88.9) (xy 341.63 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd14fd51-5fed-4856-b2ff-91c0e3f697ce")
+	)
 	(label "D-"
 		(at 95.25 60.96 0)
 		(effects
@@ -5002,8 +6297,28 @@
 		)
 		(uuid "0aebf161-162a-4b73-b270-12562aeb43d5")
 	)
+	(label "ROW_2"
+		(at 292.1 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "140ebd97-7111-49d2-8dd9-aefc0db1daf7")
+	)
+	(label "QSPI_SD0"
+		(at 185.42 205.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1424a6c5-16ad-4685-bb5f-430a193038fd")
+	)
 	(label "USB_BOOT"
-		(at 26.67 146.05 0)
+		(at 76.2 198.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5011,6 +6326,26 @@
 			(justify left bottom)
 		)
 		(uuid "1524949d-9a01-405b-bae5-419c1c291bcd")
+	)
+	(label "ROW_2"
+		(at 193.04 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "16ffc478-4239-4936-8cf6-eb82d8dc7fff")
+	)
+	(label "COL_4"
+		(at 341.63 60.96 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2207fd1b-c21a-401b-873f-3ee39427aaab")
 	)
 	(label "D+"
 		(at 95.25 53.34 0)
@@ -5022,15 +6357,15 @@
 		)
 		(uuid "24e3f700-836b-4c0b-9dc0-87b19c8aff8f")
 	)
-	(label "QSPI_SD2"
-		(at 54.61 156.21 0)
+	(label "COL_4"
+		(at 193.04 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "253bbbec-fccb-4049-b675-e6cbc0e02d18")
+		(uuid "2ec5d773-18b2-4b43-89c8-0405dcf1aa07")
 	)
 	(label "QSPI_SD1"
 		(at 142.24 72.39 180)
@@ -5043,16 +6378,6 @@
 		(uuid "32292814-41ca-4867-ab2f-7154a7b9ada5")
 	)
 	(label "QSPI_SD3"
-		(at 54.61 158.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "34ce2ed6-a130-440f-8f5e-8fe9b7109766")
-	)
-	(label "QSPI_SD3"
 		(at 142.24 77.47 180)
 		(effects
 			(font
@@ -5061,6 +6386,16 @@
 			(justify right bottom)
 		)
 		(uuid "3ca12a17-7471-4bb3-aa9e-eb094c42ea2e")
+	)
+	(label "COL_5"
+		(at 355.6 60.96 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e808a52-1a48-4ff3-b460-67ff01357689")
 	)
 	(label "QSPI_SS"
 		(at 142.24 64.77 180)
@@ -5071,6 +6406,16 @@
 			(justify right bottom)
 		)
 		(uuid "3f8e2c38-9860-433e-bce6-c1789a94fe95")
+	)
+	(label "QSPI_SS"
+		(at 102.87 198.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "496d438c-8c3b-4b72-a193-c0f0a2a6eff3")
 	)
 	(label "XIN"
 		(at 142.24 92.71 180)
@@ -5083,7 +6428,7 @@
 		(uuid "4983fbc2-0cc1-4132-905d-930e43a893a4")
 	)
 	(label "XIN"
-		(at 53.34 177.8 0)
+		(at 55.88 177.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5091,6 +6436,56 @@
 			(justify left bottom)
 		)
 		(uuid "4a4e37c3-f283-4cb9-b50e-d483be9d1da5")
+	)
+	(label "COL_2"
+		(at 313.69 60.96 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62cc8907-33a5-4518-8e78-52b86e76bf17")
+	)
+	(label "ROW_1"
+		(at 193.04 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "646de46d-0848-423e-a778-45fa14bcdc6e")
+	)
+	(label "ROW_1"
+		(at 292.1 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6d37bcca-2df4-4ac2-9079-9684f68c7d3a")
+	)
+	(label "QSPI_SD1"
+		(at 104.14 200.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7469a4e8-645d-4329-9122-04238b2510d2")
+	)
+	(label "ROW_4"
+		(at 193.04 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "812840a2-79b8-4b65-bfeb-a452707ed202")
 	)
 	(label "D+"
 		(at 142.24 54.61 180)
@@ -5112,6 +6507,16 @@
 		)
 		(uuid "9774e431-41f3-4f1c-b967-f8d6af6d9540")
 	)
+	(label "ROW_4"
+		(at 292.1 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "98d9ce7d-54cd-4495-9382-2b90be2e4146")
+	)
 	(label "QSPI_SD2"
 		(at 142.24 74.93 180)
 		(effects
@@ -5123,7 +6528,7 @@
 		(uuid "9df1da15-2ff1-416f-b115-da83981a22d8")
 	)
 	(label "XOUT"
-		(at 53.34 185.42 0)
+		(at 55.88 185.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5131,6 +6536,16 @@
 			(justify left bottom)
 		)
 		(uuid "a1631578-b297-4f07-917b-e92dd7ecb678")
+	)
+	(label "COL_5"
+		(at 193.04 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3b6b30f-027f-4d6d-acec-69a6634ce387")
 	)
 	(label "XOUT"
 		(at 142.24 102.87 180)
@@ -5142,15 +6557,15 @@
 		)
 		(uuid "aaae9d38-39dc-4ef1-aad5-7323c93aa0b8")
 	)
-	(label "QSPI_SD0"
-		(at 54.61 151.13 0)
+	(label "QSPI_SD2"
+		(at 104.14 203.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "abd87f64-01bb-43bd-80a7-699f6693b2b5")
+		(uuid "c15a1ecc-19a6-4803-89f9-849b4ba7331b")
 	)
 	(label "QSPI_SCLK"
 		(at 142.24 80.01 180)
@@ -5162,25 +6577,65 @@
 		)
 		(uuid "c48f543a-7e8e-46c9-b074-55f5e46030f3")
 	)
-	(label "QSPI_SCLK"
-		(at 54.61 148.59 0)
+	(label "COL_3"
+		(at 193.04 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c8d2c83e-c940-4e19-a48a-311ca1c1b863")
+		(uuid "c8ca0611-c9ee-418e-a7d8-a2278ffa8374")
 	)
-	(label "QSPI_SD1"
-		(at 54.61 153.67 0)
+	(label "COL_6"
+		(at 369.57 60.96 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c8ebee2f-85b6-4905-a0ce-45cb15c30cee")
+		(uuid "c91f2425-f05d-4787-a1b2-0f43fb275642")
+	)
+	(label "COL_2"
+		(at 193.04 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cec5b3cb-c6a7-413c-9d3c-b0ad497ba06a")
+	)
+	(label "COL_1"
+		(at 193.04 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf2ea1da-767e-43fc-b28e-f6952eaf3272")
+	)
+	(label "COL_3"
+		(at 327.66 60.96 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d36f1159-3d6b-4cf2-a5ab-702f4cb43b87")
+	)
+	(label "QSPI_SCLK"
+		(at 185.42 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eaabae95-f406-41f7-b605-bb21de5258eb")
 	)
 	(label "QSPI_SD0"
 		(at 142.24 69.85 180)
@@ -5192,15 +6647,143 @@
 		)
 		(uuid "ec878f14-5f4c-47ab-b346-7754ddd272cb")
 	)
-	(label "QSPI_SS"
-		(at 54.61 146.05 0)
+	(label "ROW_3"
+		(at 193.04 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "faebfca1-5d89-47f9-9faa-18cbbbb86682")
+		(uuid "ee30f579-5f68-4ab4-a87d-3e1066f1a49f")
+	)
+	(label "COL_6"
+		(at 193.04 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f00eddd1-3b5c-499d-87d7-4a07104f9971")
+	)
+	(label "QSPI_SD3"
+		(at 185.42 200.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3481445-d06f-4b63-8edc-39af7a0f57d2")
+	)
+	(label "COL_1"
+		(at 299.72 60.96 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f91a42bb-c472-4292-ad6c-14ec6525ba1f")
+	)
+	(label "ROW_3"
+		(at 292.1 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fc4106c8-f1c7-4a6d-8ac0-e8b567b1e6ed")
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 360.68 81.28 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "00ac38c2-420c-4822-a58a-8998e35681b8")
+		(property "Reference" "D3"
+			(at 363.22 80.0099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 363.22 82.5499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 360.68 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 360.68 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 360.68 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 360.68 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 360.68 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9a8")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340e2")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:+3.3V")
@@ -5264,6 +6847,182 @@
 			(project ""
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 332.74 81.28 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ab72db9-7099-4b40-bb05-ee55fe654ec5")
+		(property "Reference" "D2"
+			(at 335.28 80.0099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 335.28 82.5499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 332.74 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 332.74 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 332.74 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 332.74 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 332.74 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9a9")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340e3")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 374.65 124.46 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0cff8444-dd81-4c0a-9ffc-c642f519f497")
+		(property "Reference" "D18"
+			(at 377.19 123.1899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 377.19 125.7299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 374.65 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 374.65 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 374.65 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 374.65 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 374.65 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9aa")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340e4")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -5539,6 +7298,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 374.65 104.14 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "14e8147d-0897-4af6-8925-a35aedc20ae8")
+		(property "Reference" "D12"
+			(at 377.19 102.8699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 377.19 105.4099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 374.65 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 374.65 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 374.65 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 374.65 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 374.65 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9ab")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340e5")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+1V1")
 		(at 162.56 30.48 0)
 		(unit 1)
@@ -5605,6 +7452,142 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 302.26 118.11 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17331e29-e39f-4701-9b44-c3edc194af8b")
+		(property "Reference" "MX16"
+			(at 302.26 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 302.26 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 302.26 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 302.26 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 302.26 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "51a05719-be4f-4e49-ad1d-3455a3ee1e3a")
+		)
+		(pin "1"
+			(uuid "710160b2-3e2f-48e2-99ec-b65a8cfddac8")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 330.2 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19097281-f145-48cf-87fb-1e2745133ab0")
+		(property "Reference" "MX14"
+			(at 330.2 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 330.2 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 330.2 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 330.2 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 330.2 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4f1d5411-81bb-453a-bee7-0b5d57959f5c")
+		)
+		(pin "1"
+			(uuid "4449a94c-44db-44ec-b342-20a030d8df13")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 149.86 34.29 180)
 		(unit 1)
@@ -5631,7 +7614,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 149.86 34.29 0)
 			(effects
 				(font
@@ -5741,7 +7724,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 53.34 135.89 0)
+		(at 175.26 184.15 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5750,25 +7733,23 @@
 		(fields_autoplaced yes)
 		(uuid "22d45d0e-3c0d-4e37-b05f-fc464a3ede7e")
 		(property "Reference" "R4"
-			(at 55.88 134.6199 0)
+			(at 175.26 177.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "DNF"
-			(at 55.88 137.1599 0)
+			(at 175.26 180.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 51.562 135.89 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 175.26 182.372 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5777,7 +7758,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 53.34 135.89 0)
+			(at 175.26 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5786,7 +7767,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 53.34 135.89 0)
+			(at 175.26 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5835,7 +7816,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Panasonic_EVQPUJ_EVQPUA"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG"
 			(at 128.27 46.99 0)
 			(effects
 				(font
@@ -5944,17 +7925,104 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 74.93 166.37 0)
+		(lib_id "Device:D")
+		(at 332.74 100.33 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
+		(uuid "2547deb7-b014-4b12-931e-efa1ec0f0166")
+		(property "Reference" "D8"
+			(at 335.28 99.0599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 335.28 101.5999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 332.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 332.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 332.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 332.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 332.74 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9ac")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340e6")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 205.74 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(uuid "27497d30-d7cc-4ea2-8480-7f8c4dd0c011")
 		(property "Reference" "#PWR021"
-			(at 74.93 172.72 0)
+			(at 97.79 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5963,7 +8031,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.93 171.45 0)
+			(at 101.854 208.534 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5971,7 +8039,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 166.37 0)
+			(at 104.14 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5980,7 +8048,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 166.37 0)
+			(at 104.14 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5989,7 +8057,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 166.37 0)
+			(at 104.14 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6001,7 +8069,7 @@
 			(uuid "2b90ccf9-e48a-4b1b-915a-0f77356925c6")
 		)
 		(instances
-			(project ""
+			(project "kea-board"
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
 					(reference "#PWR021")
 					(unit 1)
@@ -6077,6 +8145,229 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 358.14 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2de8cf21-a0c4-41ee-a1d5-3e860b48e9b8")
+		(property "Reference" "MX3"
+			(at 358.14 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 358.14 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 358.14 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 358.14 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 358.14 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6a80643e-e666-48a2-a721-cbff02c14d71")
+		)
+		(pin "1"
+			(uuid "b3caa563-5a5f-458e-90ae-dd13990eb511")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 374.65 85.09 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "32845a66-42a5-4a50-b1d4-c124d778b34d")
+		(property "Reference" "D6"
+			(at 377.19 83.8199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 377.19 86.3599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 374.65 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 374.65 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 374.65 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 374.65 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 374.65 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9ad")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340e7")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 344.17 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "36144ad3-5639-4901-8158-0ee6e20daaa6")
+		(property "Reference" "MX7"
+			(at 344.17 84.836 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 344.17 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 344.17 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 344.17 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 344.17 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3e99e4f4-52e2-492a-a06b-11c43b989e6c")
+		)
+		(pin "1"
+			(uuid "81ccc6f5-166f-4bdf-8d5a-16b91bb61350")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Crystal_GND24")
 		(at 40.64 181.61 270)
 		(unit 1)
@@ -6101,7 +8392,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm"
 			(at 40.64 181.61 0)
 			(effects
 				(font
@@ -6150,8 +8441,75 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 372.11 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "38462843-77e4-4197-be3d-c8c6081c185e")
+		(property "Reference" "MX12"
+			(at 372.11 91.186 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 372.11 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 372.11 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 372.11 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 372.11 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7f809dc5-36e8-49f7-a15a-16fdeb4193ea")
+		)
+		(pin "1"
+			(uuid "2694c4a7-e9ba-4dd3-a5bf-603e6ca1bcf8")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 29.21 148.59 0)
+		(at 66.04 198.12 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6160,7 +8518,7 @@
 		(fields_autoplaced yes)
 		(uuid "39bf4f78-dbd4-479d-bbe5-36ff95c5acea")
 		(property "Reference" "#PWR018"
-			(at 29.21 154.94 0)
+			(at 59.69 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6169,15 +8527,16 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 29.21 153.67 0)
+			(at 62.23 198.1199 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 29.21 148.59 0)
+			(at 66.04 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6186,7 +8545,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 29.21 148.59 0)
+			(at 66.04 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6195,7 +8554,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 29.21 148.59 0)
+			(at 66.04 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6217,7 +8576,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 81.28 137.16 0)
+		(at 189.23 189.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6226,7 +8585,7 @@
 		(fields_autoplaced yes)
 		(uuid "3d9ba1ef-fd5c-443b-aaa5-aa4c5f04f6ef")
 		(property "Reference" "#PWR017"
-			(at 81.28 143.51 0)
+			(at 189.23 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6235,7 +8594,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 81.28 142.24 0)
+			(at 189.23 194.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6243,7 +8602,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 137.16 0)
+			(at 189.23 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6252,7 +8611,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 137.16 0)
+			(at 189.23 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6261,7 +8620,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 81.28 137.16 0)
+			(at 189.23 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6276,6 +8635,73 @@
 			(project ""
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 344.17 130.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3e29dd28-7158-4d9d-80cf-030efbf73199")
+		(property "Reference" "MX19"
+			(at 344.17 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 344.17 124.714 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 344.17 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 344.17 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 344.17 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4bf692b4-7e3d-4a5e-ae0f-ab72eedd7e40")
+		)
+		(pin "1"
+			(uuid "a79f70e1-d228-4656-bde9-59662e59fb12")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX19")
 					(unit 1)
 				)
 			)
@@ -6342,6 +8768,74 @@
 			(project ""
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 330.2 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "42971ebb-f1d5-4105-a5a5-a19df3c00873")
+		(property "Reference" "MX2"
+			(at 330.2 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 330.2 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 330.2 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 330.2 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 330.2 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b6f148f6-ee17-48bc-bf81-ef88be926adb")
+		)
+		(pin "1"
+			(uuid "ea4bc891-9502-41a3-8d1c-880d4eb4c73d")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX2")
 					(unit 1)
 				)
 			)
@@ -6441,7 +8935,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 203.2 34.29 0)
 			(effects
 				(font
@@ -6597,6 +9091,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 360.68 120.65 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "54ef7919-3366-4e2a-b070-fb8381f566b4")
+		(property "Reference" "D15"
+			(at 363.22 119.3799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 363.22 121.9199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 360.68 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 360.68 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 360.68 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 360.68 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 360.68 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9ae")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340e8")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 157.48 36.83 0)
 		(unit 1)
@@ -6657,6 +9239,161 @@
 			(project ""
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 330.2 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "62589bd7-2e2c-422e-a19f-0ba8bc171097")
+		(property "Reference" "MX8"
+			(at 330.2 87.376 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 330.2 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 330.2 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 330.2 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 330.2 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b3126cc2-6311-41eb-b6fc-75a8c9a9ca5d")
+		)
+		(pin "1"
+			(uuid "9de6d4c0-7f60-417c-bbed-1be14d098b17")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 304.8 85.09 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6487fb5d-022a-4ea6-b89d-7449ab880f4e")
+		(property "Reference" "D4"
+			(at 307.34 83.8199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 307.34 86.3599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 304.8 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 304.8 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 304.8 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 304.8 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 304.8 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9af")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340e9")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -6757,7 +9494,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 24.13 185.42 0)
 			(effects
 				(font
@@ -6794,6 +9531,73 @@
 			(project "kea-board"
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
 					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 302.26 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6f32b133-55a5-4bd1-9054-a8c0bc119569")
+		(property "Reference" "MX10"
+			(at 302.26 90.932 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 302.26 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 302.26 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 302.26 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 302.26 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1a757173-e27f-4975-8685-d01ee110fd75")
+		)
+		(pin "1"
+			(uuid "7c8cd2c7-811c-43f2-ad2f-4346b4dce037")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX10")
 					(unit 1)
 				)
 			)
@@ -6866,6 +9670,93 @@
 		)
 	)
 	(symbol
+		(lib_id "Downloaded:W25Q80DVSSIG")
+		(at 104.14 198.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7196d5c0-3622-43c7-8c3e-56105a479fe9")
+		(property "Reference" "U4"
+			(at 144.78 187.96 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "W25Q80DVSSIG"
+			(at 144.78 190.5 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "WIN_SS-8_WIN"
+			(at 104.14 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "W25Q80DVSSIG"
+			(at 104.14 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "767e18b5-e00c-49dd-8005-fdae9d8e756f")
+		)
+		(pin "1"
+			(uuid "8961adae-689e-40b9-ac15-992f7aaee411")
+		)
+		(pin "5"
+			(uuid "5ceccc20-119a-4793-b618-f3fb0f7dc7bc")
+		)
+		(pin "3"
+			(uuid "a2cb00dc-c434-4273-a333-45069ed90736")
+		)
+		(pin "7"
+			(uuid "503b00e7-f9a7-4d6c-b419-14b89adae959")
+		)
+		(pin "8"
+			(uuid "a98b592d-f1ab-4637-928d-95f789d54b14")
+		)
+		(pin "4"
+			(uuid "1e484f9c-e035-4709-915a-274375926ecc")
+		)
+		(pin "6"
+			(uuid "6d19600f-2414-4cb8-be8e-75a439300b79")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 167.64 130.81 0)
 		(unit 1)
@@ -6926,6 +9817,94 @@
 			(project ""
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 374.65 143.51 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7b96f1ea-506b-4d77-a579-b7e06ce1f5db")
+		(property "Reference" "D21"
+			(at 377.19 142.2399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 377.19 144.7799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 374.65 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 374.65 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 374.65 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 374.65 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 374.65 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "da5003e0-1ab9-49f1-9be2-eee0ca102a06")
+		)
+		(pin "1"
+			(uuid "50abec26-cc8e-4a46-b03e-3a036cdc65a9")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -7087,6 +10066,73 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 372.11 137.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "835e097d-7864-4fb9-996c-ba4ea1bd8d15")
+		(property "Reference" "MX21"
+			(at 372.11 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 372.11 131.064 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 372.11 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 372.11 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 372.11 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e4076293-1d31-4089-80e3-727e5ed44574")
+		)
+		(pin "1"
+			(uuid "a75aa255-e9cd-4d63-8e6c-cf6a71bcc857")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 76.2 66.04 0)
 		(unit 1)
@@ -7180,7 +10226,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 214.63 34.29 0)
 			(effects
 				(font
@@ -7289,6 +10335,162 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 318.77 85.09 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a6abea1-142d-49f7-85c0-a79417e3c98a")
+		(property "Reference" "D5"
+			(at 321.31 83.8199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 321.31 86.3599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 318.77 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 318.77 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 318.77 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 318.77 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 318.77 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9b0")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340ea")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 316.23 118.11 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a75a387-60c4-4844-b2b5-49faf9baf08e")
+		(property "Reference" "MX17"
+			(at 316.23 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 316.23 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 316.23 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 316.23 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 316.23 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3d95bee1-704c-407b-9ab3-89ca11e2652e")
+		)
+		(pin "1"
+			(uuid "6e72e7b6-f7f7-4009-ad26-5a8f7a461716")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 248.92 34.29 0)
 		(unit 1)
@@ -7316,7 +10518,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 248.92 34.29 0)
 			(effects
 				(font
@@ -7385,7 +10587,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 140.97 34.29 0)
 			(effects
 				(font
@@ -7428,33 +10630,35 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 21.59 148.59 180)
+		(lib_id "Device:D")
+		(at 304.8 124.46 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9539c349-6932-4745-861b-695a15ed8ee1")
-		(property "Reference" "J2"
-			(at 21.59 139.7 0)
+		(uuid "95c01537-83ed-4df5-a15c-9f438344a29b")
+		(property "Reference" "D16"
+			(at 307.34 123.1899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02"
-			(at 21.59 142.24 0)
+		(property "Value" "D"
+			(at 307.34 125.7299 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 21.59 148.59 0)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 304.8 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7463,7 +10667,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 21.59 148.59 0)
+			(at 304.8 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7471,8 +10675,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 21.59 148.59 0)
+		(property "Description" "Diode"
+			(at 304.8 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 304.8 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 304.8 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7481,15 +10703,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "eb79e831-60e8-4fcc-a08a-1e0d4fdf8379")
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9b1")
 		)
 		(pin "1"
-			(uuid "20013fd6-ee1f-46ad-8e97-1db8b6b001c2")
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340eb")
 		)
 		(instances
 			(project ""
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
-					(reference "J2")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -7497,7 +10719,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 81.28 134.62 0)
+		(at 189.23 186.69 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7506,7 +10728,7 @@
 		(fields_autoplaced yes)
 		(uuid "95f8b1f1-01bc-4e79-b3b1-df2979a55cd8")
 		(property "Reference" "C13"
-			(at 83.82 133.3562 0)
+			(at 191.77 185.4262 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7515,7 +10737,7 @@
 			)
 		)
 		(property "Value" "100nf"
-			(at 83.82 135.8962 0)
+			(at 191.77 187.9662 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7523,8 +10745,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 81.28 134.62 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 189.23 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7533,7 +10755,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 81.28 134.62 0)
+			(at 189.23 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7542,7 +10764,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 81.28 134.62 0)
+			(at 189.23 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7593,7 +10815,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 21.59 213.36 0)
 			(effects
 				(font
@@ -7770,6 +10992,74 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 372.11 118.11 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "97580879-9747-41ce-90a4-a70f750d26b0")
+		(property "Reference" "MX18"
+			(at 372.11 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 372.11 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 372.11 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 372.11 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 372.11 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "44709561-ea9c-4984-8c36-8e9330bfa490")
+		)
+		(pin "1"
+			(uuid "9d0082c2-3204-4619-b45d-92295d5eb186")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 181.61 31.75 0)
 		(unit 1)
@@ -7902,6 +11192,384 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 344.17 111.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9b2e888c-6eb6-4dab-9bb4-433640923b82")
+		(property "Reference" "MX13"
+			(at 344.17 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 344.17 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 344.17 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 344.17 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 344.17 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b8c45010-2141-4d7e-9bd0-3c099415c92e")
+		)
+		(pin "1"
+			(uuid "c60fe2bd-e99b-40aa-8d89-9ba7c466573d")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 304.8 104.14 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d8ec721-399c-49a5-b5c5-bb600b0fbf2a")
+		(property "Reference" "D10"
+			(at 307.34 102.8699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 307.34 105.4099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 304.8 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 304.8 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 304.8 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 304.8 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 304.8 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9b2")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340ec")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 346.71 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9fbef475-1735-415f-ae1f-5b70c0143661")
+		(property "Reference" "D1"
+			(at 349.25 77.4699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 349.25 80.0099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 346.71 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 346.71 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 346.71 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 346.71 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 346.71 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9b3")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340ed")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPST")
+		(at 71.12 198.12 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ff94cf6-cb2c-414e-8c08-6dc32a81488b")
+		(property "Reference" "SW2"
+			(at 71.12 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BOOT"
+			(at 71.12 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG"
+			(at 71.12 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 71.12 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 71.12 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "82393627-9218-4fde-9b91-78fc1f51b881")
+		)
+		(pin "2"
+			(uuid "6ccbdd61-875a-4ee5-a625-8190ad2568da")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 344.17 72.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a6cf5a28-8dde-45b4-af19-7631956c67c7")
+		(property "Reference" "MX1"
+			(at 344.17 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 344.17 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 344.17 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 344.17 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 344.17 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "dbc4002e-1b61-4768-b32b-090a72a34e98")
+		)
+		(pin "1"
+			(uuid "9fa564c9-7ff4-4f09-950c-9dc864835319")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 191.77 34.29 0)
 		(unit 1)
@@ -7929,7 +11597,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 191.77 34.29 0)
 			(effects
 				(font
@@ -8065,7 +11733,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 237.49 34.29 0)
 			(effects
 				(font
@@ -8102,6 +11770,336 @@
 			(project "kea-board"
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 360.68 139.7 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "abf4170e-3d03-42c5-b838-ffc01a17674b")
+		(property "Reference" "D20"
+			(at 363.22 138.4299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 363.22 140.9699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 360.68 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 360.68 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 360.68 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 360.68 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 360.68 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "375bba36-71ab-4216-92ed-1d92313c5fd6")
+		)
+		(pin "1"
+			(uuid "f9fa78c1-c047-4b87-be23-535771c699b6")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 332.74 120.65 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad4430b6-4baa-438f-9d00-e489583ea7d4")
+		(property "Reference" "D14"
+			(at 335.28 119.3799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 335.28 121.9199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 332.74 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 332.74 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 332.74 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 332.74 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 332.74 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9b4")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340ee")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 346.71 137.16 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2fd3f0d-823c-40f9-b020-d3e1c70d5242")
+		(property "Reference" "D19"
+			(at 349.25 135.8899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 349.25 138.4299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 346.71 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 346.71 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 346.71 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 346.71 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 346.71 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9b5")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340ef")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 316.23 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b5920838-8b43-4a1f-b8ee-47d1817415af")
+		(property "Reference" "MX11"
+			(at 316.23 91.186 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 316.23 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 316.23 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 316.23 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 316.23 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3f635eee-7d95-4bf5-8ecb-c27ed693fc9a")
+		)
+		(pin "1"
+			(uuid "625b8993-cbf6-44f2-9ad6-ba28c7e2541f")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX11")
 					(unit 1)
 				)
 			)
@@ -8242,6 +12240,307 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 316.23 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "be356424-6390-4d47-92ff-9e278fc29e71")
+		(property "Reference" "MX5"
+			(at 316.23 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 316.23 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 316.23 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 316.23 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 316.23 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "fdd5c7ce-90ba-419d-a6b6-a933f4852529")
+		)
+		(pin "1"
+			(uuid "5cbd90d6-9811-4f93-8e4b-577b839ca8ae")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 346.71 97.79 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c0b02041-3c1f-4f74-9508-13e82911fa90")
+		(property "Reference" "D7"
+			(at 349.25 96.5199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 349.25 99.0599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 346.71 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 346.71 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 346.71 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 346.71 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 346.71 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9b6")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340f0")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x05_Pin")
+		(at 198.12 95.25 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c4d9b6fa-c71e-46ff-b970-ba17069ab30d")
+		(property "Reference" "J2"
+			(at 200.152 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05_Pin"
+			(at 197.485 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_1.00mm:PinSocket_1x05_P1.00mm_Vertical"
+			(at 198.12 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 198.12 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated"
+			(at 198.12 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "22362185-f1a7-4790-91bc-dee9472260ef")
+		)
+		(pin "2"
+			(uuid "4e72c54e-a560-4499-bd99-de3b9a4dc5ef")
+		)
+		(pin "3"
+			(uuid "a178eb45-9e90-4e03-a831-0abfd8a6cc78")
+		)
+		(pin "4"
+			(uuid "01f411a9-f6f7-4f31-9807-4e92c3c46a43")
+		)
+		(pin "5"
+			(uuid "c963a4fe-e4c3-4383-b3fc-d088bc5c78ff")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 372.11 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c4f3aaa1-e4ad-41b9-ae85-7c0bf30cd509")
+		(property "Reference" "MX6"
+			(at 372.11 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 372.11 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 372.11 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 372.11 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 372.11 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "87496a7a-ff56-49f2-a4d4-5055f0507d4b")
+		)
+		(pin "1"
+			(uuid "e9f92b77-944a-4fd3-bac6-fca976c8f370")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 260.35 34.29 0)
 		(unit 1)
@@ -8269,7 +12568,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 260.35 34.29 0)
 			(effects
 				(font
@@ -8379,6 +12678,73 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 358.14 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cd889cc9-4c12-4333-8fbd-4dee0cfe49c7")
+		(property "Reference" "MX9"
+			(at 358.14 87.376 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 358.14 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 358.14 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 358.14 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 358.14 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c1d115bc-e94b-4b4a-8275-fcc87965e24c")
+		)
+		(pin "1"
+			(uuid "8f7e0ab3-fa75-41cc-b7da-358e98a67d09")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 59.69 48.26 0)
 		(unit 1)
@@ -8438,6 +12804,142 @@
 			(project ""
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 358.14 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d46a4dbd-cb65-4300-b353-fa64ca21f3d6")
+		(property "Reference" "MX15"
+			(at 358.14 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 358.14 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 358.14 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 358.14 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 358.14 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "df22ce4d-594d-4f27-baa7-4b21adc75138")
+		)
+		(pin "1"
+			(uuid "60ea3ae5-80cf-4ded-b0c0-ddc9ba37573b")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 302.26 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d592f80b-21e1-4577-bf39-0c0d034c188d")
+		(property "Reference" "MX4"
+			(at 302.26 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 302.26 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 302.26 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 302.26 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 302.26 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "087458f1-693d-46e0-bd47-59c23f494e73")
+		)
+		(pin "1"
+			(uuid "8ef5876f-a121-4933-b5ea-dfb1faf02cbf")
+		)
+		(instances
+			(project "kea-board"
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "MX4")
 					(unit 1)
 				)
 			)
@@ -8679,6 +13181,249 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 318.77 124.46 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "db6691b1-fde2-4310-953e-0c988d9b2175")
+		(property "Reference" "D17"
+			(at 321.31 123.1899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 321.31 125.7299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 318.77 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 318.77 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 318.77 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 318.77 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 318.77 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9b7")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340f1")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 55.88 41.91 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dbdf7063-21d8-42c2-a9ec-68fe79b53774")
+		(property "Reference" "#FLG01"
+			(at 57.785 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 59.69 41.9099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 55.88 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e06926bf-c043-4e1e-b6b8-d21f807580a1")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 318.77 104.14 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "de46da10-cd65-48a4-8b51-62a9aad3481a")
+		(property "Reference" "D11"
+			(at 321.31 102.8699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 321.31 105.4099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 318.77 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 318.77 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 318.77 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 318.77 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 318.77 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9b8")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340f2")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 226.06 34.29 0)
 		(unit 1)
@@ -8706,7 +13451,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 226.06 34.29 0)
 			(effects
 				(font
@@ -8815,33 +13560,35 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 39.37 146.05 90)
+		(lib_id "Device:D")
+		(at 360.68 100.33 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e9cee386-74af-4ffe-b6f2-40d12e67efaf")
-		(property "Reference" "R5"
-			(at 39.37 139.7 90)
+		(uuid "e3c711b3-d59c-4216-aa00-1f804972caa3")
+		(property "Reference" "D9"
+			(at 363.22 99.0599 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "1k"
-			(at 39.37 142.24 90)
+		(property "Value" "D"
+			(at 363.22 101.5999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 39.37 147.828 90)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 360.68 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8850,7 +13597,181 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 39.37 146.05 0)
+			(at 360.68 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 360.68 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 360.68 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 360.68 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9b9")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340f3")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 346.71 118.11 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7658be0-cfab-486a-b6c3-bbdba73edc15")
+		(property "Reference" "D13"
+			(at 349.25 116.8399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D"
+			(at 349.25 119.3799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 346.71 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 346.71 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 346.71 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 346.71 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 346.71 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3526f009-d193-4eaa-939f-0badda41e9ba")
+		)
+		(pin "1"
+			(uuid "77f8c63e-f5af-4b6c-b113-712d203340f4")
+		)
+		(instances
+			(project ""
+				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 88.9 198.12 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e9cee386-74af-4ffe-b6f2-40d12e67efaf")
+		(property "Reference" "R5"
+			(at 88.9 191.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 88.9 194.31 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 88.9 199.898 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 88.9 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8859,7 +13780,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 39.37 146.05 0)
+			(at 88.9 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8883,44 +13804,32 @@
 		)
 	)
 	(symbol
-		(lib_id "Memory_Flash:AT25DF041x-UxN-x")
-		(at 74.93 153.67 0)
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 358.14 133.35 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eb051a9e-ad11-4d29-a12a-ed7905cbd1d0")
-		(property "Reference" "U3"
-			(at 83.82 152.3999 0)
+		(uuid "ec287e02-29ab-4cd8-8b85-91b4c2640dc8")
+		(property "Reference" "MX20"
+			(at 358.14 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "AT25DF041x-UxN-x"
-			(at 83.82 154.9399 0)
+		(property "Value" "MX_SW_HS"
+			(at 358.14 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Package_CSP:WLCSP-8_1.58x1.63x0.35mm_Layout3x5_P0.35x0.4mm_Ball0.25mm_Pad0.25mm_NSMD"
-			(at 69.85 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.adestotech.com/wp-content/uploads/DS-AT25DF041B_040.pdf"
-			(at 74.93 135.89 0)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 358.14 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8928,8 +13837,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4-Mbit, 1.65V Minimum SPI Serial Flash Memory with Dual-I/O, WLCSP-8"
-			(at 74.93 153.67 0)
+		(property "Datasheet" "~"
+			(at 358.14 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8937,34 +13846,25 @@
 				(hide yes)
 			)
 		)
-		(pin "E3"
-			(uuid "78883f06-1a83-441b-89a3-e08f583cc836")
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 358.14 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
-		(pin "E1"
-			(uuid "8e38fb35-8c03-418b-8f35-9464a8666dac")
+		(pin "2"
+			(uuid "681a0afd-de6a-4873-8d2c-25d6cbcaf343")
 		)
-		(pin "C1"
-			(uuid "2fc3caa4-9b03-4ed6-b913-a599dab9348e")
-		)
-		(pin "A1"
-			(uuid "ba621b28-d112-4b97-b9e7-10471b657127")
-		)
-		(pin "B2"
-			(uuid "3b6b7a1e-b79c-4cd8-87ee-14e7ae4d053e")
-		)
-		(pin "C3"
-			(uuid "d8579d67-9d12-49ba-b6e3-7ae7aa67b94c")
-		)
-		(pin "A3"
-			(uuid "649e741e-2410-4e36-9426-078797162e20")
-		)
-		(pin "D2"
-			(uuid "4d8edc9a-7453-41e0-b410-802f951e71fe")
+		(pin "1"
+			(uuid "b92225f3-ea17-4de6-905a-80e09599c320")
 		)
 		(instances
-			(project ""
+			(project "kea-board"
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
-					(reference "U3")
+					(reference "MX20")
 					(unit 1)
 				)
 			)
@@ -9061,7 +13961,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 24.13 177.8 0)
 			(effects
 				(font
@@ -9113,7 +14013,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8a189fc-d200-4e50-8e38-18aa9916a804")
-		(property "Reference" "D1"
+		(property "Reference" "D23"
 			(at 49.8475 92.71 0)
 			(effects
 				(font
@@ -9174,7 +14074,7 @@
 		(instances
 			(project ""
 				(path "/f323ad6a-ea9e-4ec2-bc1a-0447e3401d4c"
-					(reference "D1")
+					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -9182,7 +14082,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 74.93 129.54 180)
+		(at 185.42 182.88 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9191,7 +14091,7 @@
 		(fields_autoplaced yes)
 		(uuid "fbcdf7ae-d575-45a3-a31d-1a31a7e70f4e")
 		(property "Reference" "#PWR016"
-			(at 74.93 123.19 0)
+			(at 185.42 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9200,7 +14100,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.93 124.46 0)
+			(at 185.42 177.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9208,7 +14108,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 129.54 0)
+			(at 185.42 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9217,7 +14117,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 129.54 0)
+			(at 185.42 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9226,7 +14126,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 129.54 0)
+			(at 185.42 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9271,7 +14171,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 48.26 187.198 90)
 			(effects
 				(font
